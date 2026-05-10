@@ -38,19 +38,19 @@
           - "--exclude=node_modules"
           - "--exclude=checker_report.txt"
 
-     - name: Levantar SpotESIfy con Docker Compose
-       community.docker.docker_compose_v2:
-         project_src: "{{ project_dest }}"
-         files:
-           - docker-compose.yml
-         build: always
-         state: present
+    - name: Levantar SpotESIfy con Docker Compose
+        community.docker.docker_compose_v2:
+          project_src: "{{ project_dest }}"
+          files:
+            - docker-compose.yml
+          build: always
+          state: present
 
-     - name: Esperar a que la API responda
-       uri:
-         url: http://127.0.0.1/api/health
-         status_code: 200
-       register: api_health
-       retries: 20
-       delay: 3
-       until: api_health.status == 200
+    - name: Esperar a que la API responda
+        uri:
+          url: http://127.0.0.1/api/health
+          status_code: 200
+        register: api_health
+        retries: 20
+        delay: 3
+        until: api_health.status == 200
