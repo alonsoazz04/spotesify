@@ -2,7 +2,7 @@ const Redis = require('ioredis');
 
 const REDIS_HOST = process.env.REDIS_HOST || 'db';
 const REDIS_PORT = process.env.REDIS_PORT || 6379;
-const REDIS_PASS = process.env.REDIS_PASS || '';
+const REDIS_PASS = process.env.REDIS_PASSWORD || '';
 const INTERVAL = process.env.COLLECT_INTERVAL || 5000;
 
 const redis = new Redis({

@@ -1,0 +1,43 @@
+============================================================
+ SpotESIfy — Informe del Checker
+ SSOO II · ESI · UCLM
+============================================================
+
+Fecha:      2026-05-10 09:17:21
+Hostname:   spotesify-vm
+MAC ID:     08:00:27:4a:33:79
+Usuario:    alumno
+Kernel:     6.8.0-110-generic
+Docker:     29.1.3
+
+============================================================
+ RESULTADOS
+============================================================
+
+  ✅ [E1]   Web accesible a través del proxy
+  ✅ [E2]   API conectada a la base de datos
+  ✅ [E3]   Catálogo de canciones accesible (5 canciones)
+  ✅ [E4]   Streaming de audio funcional
+  ✅ [E5]   Contenedor API estable (0 reinicios)
+  ✅ [E6]   Imagen optimizada (50MB, user: appuser)
+  ✅ [E7]   Healthcheck operativo
+  ✅ [E8]   Worker estable (0 reinicios)
+  ✅ [E9]   Arranque resiliente configurado
+
+============================================================
+ FLAGS
+============================================================
+
+  [E1]   5548106dee9eea2d
+  [E2]   a13779668b21bda0
+  [E3]   a8ebf69002fe873e
+  [E4]   3ca6d46dfad3de70
+  [E5]   7b24181cb0fd9021
+  [E6]   c3e457a8e907387d
+  [E7]   ee1af97fd5f6cc1a
+  [E8]   3722e5a083fd5786
+  [E9]   a1843fa6e48f683e
+
+  Integridad: 5e29cd8a1058e2793821e98e6ee4c677
+
+============================================================
