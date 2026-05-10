@@ -13,6 +13,7 @@
           - docker.io
           - docker-compose-v2
           - python3-docker
+          - rsync
         state: present
         update_cache: true
 
