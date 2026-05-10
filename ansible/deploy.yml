@@ -44,7 +44,6 @@
         project_src: "{{ project_dest }}"
         files:
           - docker-compose.yml
-        build: always
         state: present
 
     - name: Esperar a que la API responda
